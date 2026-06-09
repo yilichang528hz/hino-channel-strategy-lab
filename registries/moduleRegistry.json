@@ -1,0 +1,170 @@
+[
+  {
+    "moduleId": "ch-01-s-04-visual",
+    "chapterId": "ch-01",
+    "sectionId": "ch-01-s-04",
+    "promptPath": "prompts/dynamic/ch-01-s-04-module.txt",
+    "scriptPath": "visuals/ch-01-visual.js",
+    "containerId": "visual-ch-01-s-04",
+    "visualType": "section_dynamic_module",
+    "technology": [
+      "SVG",
+      "CSS animation",
+      "native JavaScript"
+    ],
+    "interactionType": "question-map",
+    "i18nKeys": [
+      "zh",
+      "en",
+      "ja"
+    ],
+    "accessibilityNotes": "Focusable visual card, aria label, reduced motion friendly",
+    "performanceNotes": "Rendered after chapter load only",
+    "qaStatus": "static check passed",
+    "sourceSectionSummary": "Research Questions Map"
+  },
+  {
+    "moduleId": "ch-02-s-02-visual",
+    "chapterId": "ch-02",
+    "sectionId": "ch-02-s-02",
+    "promptPath": "prompts/dynamic/ch-02-s-02-module.txt",
+    "scriptPath": "visuals/ch-02-visual.js",
+    "containerId": "visual-ch-02-s-02",
+    "visualType": "section_dynamic_module",
+    "technology": [
+      "SVG",
+      "CSS animation",
+      "native JavaScript"
+    ],
+    "interactionType": "evidence-pyramid",
+    "i18nKeys": [
+      "zh",
+      "en",
+      "ja"
+    ],
+    "accessibilityNotes": "Focusable visual card, aria label, reduced motion friendly",
+    "performanceNotes": "Rendered after chapter load only",
+    "qaStatus": "static check passed",
+    "sourceSectionSummary": "Evidence Tier Matrix"
+  },
+  {
+    "moduleId": "ch-03-s-02-visual",
+    "chapterId": "ch-03",
+    "sectionId": "ch-03-s-02",
+    "promptPath": "prompts/dynamic/ch-03-s-02-module.txt",
+    "scriptPath": "visuals/ch-03-visual.js",
+    "containerId": "visual-ch-03-s-02",
+    "visualType": "section_dynamic_module",
+    "technology": [
+      "SVG",
+      "CSS animation",
+      "native JavaScript"
+    ],
+    "interactionType": "tco-slider",
+    "i18nKeys": [
+      "zh",
+      "en",
+      "ja"
+    ],
+    "accessibilityNotes": "Focusable visual card, aria label, reduced motion friendly",
+    "performanceNotes": "Rendered after chapter load only",
+    "qaStatus": "static check passed",
+    "sourceSectionSummary": "TCO Scenario Sandbox"
+  },
+  {
+    "moduleId": "ch-04-s-04-visual",
+    "chapterId": "ch-04",
+    "sectionId": "ch-04-s-04",
+    "promptPath": "prompts/dynamic/ch-04-s-04-module.txt",
+    "scriptPath": "visuals/ch-04-visual.js",
+    "containerId": "visual-ch-04-s-04",
+    "visualType": "section_dynamic_module",
+    "technology": [
+      "SVG",
+      "CSS animation",
+      "native JavaScript"
+    ],
+    "interactionType": "energy-matrix",
+    "i18nKeys": [
+      "zh",
+      "en",
+      "ja"
+    ],
+    "accessibilityNotes": "Focusable visual card, aria label, reduced motion friendly",
+    "performanceNotes": "Rendered after chapter load only",
+    "qaStatus": "static check passed",
+    "sourceSectionSummary": "Energy Pathway Matrix"
+  },
+  {
+    "moduleId": "ch-05-s-01-visual",
+    "chapterId": "ch-05",
+    "sectionId": "ch-05-s-01",
+    "promptPath": "prompts/dynamic/ch-05-s-01-module.txt",
+    "scriptPath": "visuals/ch-05-visual.js",
+    "containerId": "visual-ch-05-s-01",
+    "visualType": "section_dynamic_module",
+    "technology": [
+      "SVG",
+      "CSS animation",
+      "native JavaScript"
+    ],
+    "interactionType": "six-layer",
+    "i18nKeys": [
+      "zh",
+      "en",
+      "ja"
+    ],
+    "accessibilityNotes": "Focusable visual card, aria label, reduced motion friendly",
+    "performanceNotes": "Rendered after chapter load only",
+    "qaStatus": "static check passed",
+    "sourceSectionSummary": "Six-layer Integrated Model"
+  },
+  {
+    "moduleId": "ch-06-s-05-visual",
+    "chapterId": "ch-06",
+    "sectionId": "ch-06-s-05",
+    "promptPath": "prompts/dynamic/ch-06-s-05-module.txt",
+    "scriptPath": "visuals/ch-06-visual.js",
+    "containerId": "visual-ch-06-s-05",
+    "visualType": "section_dynamic_module",
+    "technology": [
+      "SVG",
+      "CSS animation",
+      "native JavaScript"
+    ],
+    "interactionType": "agent-flow",
+    "i18nKeys": [
+      "zh",
+      "en",
+      "ja"
+    ],
+    "accessibilityNotes": "Focusable visual card, aria label, reduced motion friendly",
+    "performanceNotes": "Rendered after chapter load only",
+    "qaStatus": "static check passed",
+    "sourceSectionSummary": "AI Agent Review Workflow"
+  },
+  {
+    "moduleId": "ch-07-s-05-visual",
+    "chapterId": "ch-07",
+    "sectionId": "ch-07-s-05",
+    "promptPath": "prompts/dynamic/ch-07-s-05-module.txt",
+    "scriptPath": "visuals/ch-07-visual.js",
+    "containerId": "visual-ch-07-s-05",
+    "visualType": "section_dynamic_module",
+    "technology": [
+      "SVG",
+      "CSS animation",
+      "native JavaScript"
+    ],
+    "interactionType": "roadmap",
+    "i18nKeys": [
+      "zh",
+      "en",
+      "ja"
+    ],
+    "accessibilityNotes": "Focusable visual card, aria label, reduced motion friendly",
+    "performanceNotes": "Rendered after chapter load only",
+    "qaStatus": "static check passed",
+    "sourceSectionSummary": "Future Research Roadmap"
+  }
+]

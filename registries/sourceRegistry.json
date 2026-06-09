@@ -1,0 +1,20 @@
+[
+  {
+    "sourceId": "source-001",
+    "fileName": "[無投稿資訊]Hotai_HINO_Global_Strategy_Batch06_Final_Combined.docx",
+    "fileType": "docx",
+    "detectedPurpose": "research paper source",
+    "sourceReliability": "user-provided manuscript with public references listed",
+    "needsAuthoritySupplement": true,
+    "riskNotes": "Facts involving transactions, policy, regulation, market data, and standards should be verified against public authoritative sources before external publication."
+  },
+  {
+    "sourceId": "source-002",
+    "fileName": "已貼上文字 (1).txt",
+    "fileType": "txt",
+    "detectedPurpose": "website generation master prompt",
+    "sourceReliability": "user-provided production specification",
+    "needsAuthoritySupplement": false,
+    "riskNotes": "Rules govern static site, image paths, i18n, theme switching, and public cleanup."
+  }
+]
